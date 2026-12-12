@@ -58,5 +58,3 @@
     3. Idea Central:
        Quién conoce a Jesús como su Pastor, puede gozar de diez beneficios admirables.
     ```
-
-<a href="indice.md" target="_blank">*Indice Temático*</a>

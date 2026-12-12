@@ -3,7 +3,7 @@
 ✍️ **Autor:** Michael Briones - *Actualizado al 05 de Noviembre de 2026. Todos los derechos reservados.*
 
 
-<a href="./como-estudiar.md" target="_blank">*Cómo Estudiar*</a> - <a href="./como-bosquejar.md" target="_blank">*Cómo Bosquejar*</a> - <a href="./ejemplo.md" target="_blank">*Ejemplo de Sermón*</a> - <a href="./Presentaciones-Marp/README.md" target="_blank">*App Generador Diapositivas*</a>
+<a href="./como-estudiar.md" target="_blank">*Cómo Estudiar*</a> - <a href="./como-bosquejar.md" target="_blank">*Cómo Bosquejar*</a> - <a href="./ejemplo.md" target="_blank">*Ejemplo de Sermón*</a>
 
 ## Tabla de Contenido Temático
 

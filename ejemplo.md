@@ -59,5 +59,3 @@
 1. La vida cristiana se fundamenta en una constante dependencia de Dios y de la comunidad de fe en lugar de la autosuficiencia humana.
 
 2. Esta relación diaria con Cristo, su Palabra, la oración y el apoyo mutuo es lo que verdaderamente sostiene y fortalece al creyente.
-
-<a href="indice.md" target="_blank">*Indice Temático*</a>
